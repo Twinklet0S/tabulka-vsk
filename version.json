@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1",
-  "apkUrl": "https://github.com/Twinklet0S/tabulka-vsk/releases/download/v1.0/Tabel_VSK_1.0.apk",
-  "notes": "Первый релиз Табулька ВСК"
+  "versionCode": 2,
+  "versionName": "v1.0.1",
+  "apkUrl": "https://github.com/Twinklet0S/tabulka-vsk/releases/download/1.0.1/Tabel_VSK_1.0.1.apk",
+  "notes": "• Добавлен растягиваемый виджет графика смен на рабочий стол\n• В календаре и настройках добавлен учёт «Отписки» со снятием подсветки дня\n• Расчёт стоимости 1 шары был перенесён на главный экран\n• Нижняя панель навигации и статус-бар адаптированы под тёмную тему"
 }
